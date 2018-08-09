@@ -1,5 +1,3 @@
-# Project 1 : ReBook50
-
 Requirement of this project is already described in [README.md](https://github.com/samarthgr/web50/blob/master/project1/README.md)
 
 ## Technologies Used
