@@ -7,9 +7,10 @@ Requirement of this project is already described in [README.md](https://github.c
 * **Hosting:** Heroku
 
 ## Development Stages
-* **Stage 1:** Developing the skeleton i,e. Frontend part and corresponding routes in application.py file.
-* **Stage 2:** Design and Development of Database. 
-* **Stage 3:** Integrating FrontEnd and BackEnd.
+* **Stage 1:** Developing the skeleton i,e. routes in application.py file with default html pages.
+* **Stage 2:** Design and Development of Database.
+* **Stage 3:** Developing Bussiness Logic for each route in application.py
+* **Stage 4:** Developing FrontEnd and integrating it with BackEnd.
 
 ## Stage 1
 ### Routes to implement
