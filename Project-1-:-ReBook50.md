@@ -17,7 +17,9 @@ Requirement of this project is already described in [README.md](https://github.c
 * **/register[GET, POST]** - To register new users
 * **/login[GET, POST]** - Login for users
 * **/logout[GET, POST]** - For Logging out of user
-* **/search[GET, POST]** - To search for relevant book
+* **/search[GET]** - To search for relevant book, returns json of search results
+* **/book[GET]** - Books page which has links to 10 Random books
+* **/book/<ISBN_number>[GET]** - Details of the book.
 * **/review[POST]** - To submit a review on particular book
 
 > Home page will be search page.
