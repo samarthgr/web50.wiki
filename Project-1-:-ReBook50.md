@@ -11,6 +11,7 @@ Requirement of this project is already described in [README.md](https://github.c
 * **Stage 2:** Design and Development of Database.
 * **Stage 3:** Developing Bussiness Logic for each route in application.py
 * **Stage 4:** Developing FrontEnd and integrating it with BackEnd.
+* **Stage 5:** Developing our own APIs.
 
 ## Stage 1
 ### Routes to implement
@@ -22,4 +23,4 @@ Requirement of this project is already described in [README.md](https://github.c
 * **/book/<ISBN_number>[GET]** - Details of the book.
 * **/review[POST]** - To submit a review on particular book
 
-> Home page will be search page.
+> Home page will be book page.
