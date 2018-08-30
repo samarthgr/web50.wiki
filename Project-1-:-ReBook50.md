@@ -24,3 +24,11 @@ Requirement of this project is already described in [README.md](https://github.c
 * **/review[POST]** - To submit a review on particular book
 
 > Home page will be book page.
+
+## Stage 2
+### Database Design
+
+### Tables 
+* **users** - Contains details of user like user_name, email, password_hash.
+* **books** - Contains details of book like title, isbn_number, rating, author, publisher.
+* **reviews** - Review submitted by user of a book. Contains details like user_id, book_id, review. rating. 
